@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MotoGuard QR - Emergencia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        azulClaro: {
+                            100: '#E6F0FF',
+                            200: '#CCE0FF',
+                            300: '#99C2FF',
+                            500: '#3385FF',
+                            700: '#0052CC'
+                        }
+                    },
+                    backgroundImage: {
+                        'fondo-motoguard': "url('https://i.pinimg.com/736x/f5/9e/0c/f59e0caefde00d65d2eadf409daf15f2.jpg')",
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .texto-sombra {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+            }
+            .fondo-transparente {
+                background-color: rgba(255, 255, 255, 0.90);
+            }
+        }
+    </style>
+</head>
+<body class="bg-fondo-motoguard bg-cover bg-center bg-fixed min-h-screen flex items-center justify-center p-5">
+    <div class="fondo-transparente rounded-3xl shadow-2xl p-8 max-w-md w-full border border-azulClaro-300 backdrop-blur-sm">
+        <div class="text-center mb-6">
+            <img src="MOTO.png" 
+                 alt="Logo MotoGuard QR" 
+                 class="w-48 h-auto mx-auto mb-3">
+                             <h1 class="text-2xl font-bold text-gray-800 texto-sombra">MOTO GUARD</h1>
+
+            <h1 class="text-2xl font-bold text-gray-800 texto-sombra">INFORMACIÓN DE EMERGENCIA</h1>
+            <p class="text-azulClaro-700 font-medium">Tu información • Tu seguridad • Tu vida</p>
+        </div>
+
+        <div class="space-y-5 mb-8">
+            <div class="flex items-center border-b border-azulClaro-200 pb-3">
+                <i class="fa-solid fa-user text-azulClaro-600 w-8 text-center text-lg"></i>
+                <div>
+                    <p class="text-xs text-gray-500">Nombre completo</p>
+                    <p class="font-medium text-gray-800 text-base">[Tu Nombre Completo]</p>
+                </div>
+            </div>
+
+            <div class="flex items-center border-b border-azulClaro-200 pb-3">
+                <i class="fa-solid fa-cake-candles text-azulClaro-600 w-8 text-center text-lg"></i>
+                <div>
+                    <p class="text-xs text-gray-500">Edad</p>
+                    <p class="font-medium text-gray-800 text-base">[Tu Edad]</p>
+                </div>
+            </div>
+
+            <div class="flex items-center border-b border-azulClaro-200 pb-3">
+                <i class="fa-solid fa-droplet text-red-500 w-8 text-center text-lg"></i>
+                <div>
+                    <p class="text-xs text-gray-500">Tipo de sangre</p>
+                    <p class="font-medium text-gray-800 text-base">[Ej: O+, A-, AB+]</p>
+                </div>
+            </div>
+
+            <div class="flex items-center border-b border-azulClaro-200 pb-3">
+                <i class="fa-solid fa-phone-volume text-green-600 w-8 text-center text-lg"></i>
+                <div>
+                    <p class="text-xs text-gray-500">Contacto familiar cercano</p>
+                    <p class="font-medium text-gray-800 text-base">[Nombre: +52 123 456 7890]</p>
+                </div>
+            </div>
+
+            <div class="flex items-center">
+                <i class="fa-solid fa-notes-medical text-yellow-600 w-8 text-center text-lg"></i>
+                <div>
+                    <p class="text-xs text-gray-500">Información médica adicional</p>
+                    <p class="font-medium text-gray-800 text-base">[Alergias, medicamentos o condiciones]</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="space-y-3 mb-6">
+            <div class="bg-azulClaro-100 border-l-4 border-azulClaro-500 p-3 rounded-r-lg">
+                <p class="text-sm text-azulClaro-800 flex items-start gap-2">
+                    <i class="fa-solid fa-shield-halved mt-0.5"></i>
+                    <span><strong>AVISO DE SEGURIDAD:</strong> Esta información es sensible y solo debe ser consultada por personal médico o servicios de emergencia. El uso indebido está penado por la ley.</span>
+                </p>
+            </div>
+
+            <div class="bg-yellow-50 border-l-4 border-yellow-500 p-3 rounded-r-lg">
+                <p class="text-sm text-yellow-800 flex items-start gap-2">
+                    <i class="fa-solid fa-triangle-exclamation mt-0.5"></i>
+                    <span><strong>ADVERTENCIA DE PRIVACIDAD:</strong> Protegemos tus datos conforme a la normativa vigente. No compartas este acceso con personas no autorizadas.</span>
+                </p>
+            </div>
+
+            <div class="bg-blue-50 border-l-4 border-blue-400 p-3 rounded-r-lg">
+                <p class="text-sm text-blue-800 flex items-start gap-2">
+                    <i class="fa-solid fa-info-circle mt-0.5"></i>
+                    <span><strong>FUNCIONALIDAD:</strong> Al escanear, se envía una alerta automática al contacto registrado para agilizar la atención en caso de accidente.</span>
+                </p>
+            </div>
+        </div>
+
+        <div class="text-center text-xs text-gray-600 border-t border-azulClaro-200 pt-3">
+            <p>MotoGuard QR - Stickers de emergencia para motociclistas</p>
+            <p class="mt-1">© 2026 - Todos los derechos reservados</p>
+        </div>
+    </div>
+</body>
+</html>
